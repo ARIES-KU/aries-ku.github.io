@@ -435,6 +435,8 @@ html[data-look="black"] footer small{color:#7A7A7A}
 /* review-only switches, bottom left: Thai font (Thai pages) above the colour theme */
 .review-sw{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 html[data-thfont="bai"]{--thai:'Bai Jamjuree','IBM Plex Sans',system-ui,sans-serif}
+/* on a Thai page, Bai Jamjuree replaces every family (labels, EN tags, numbers too), as in EmpireOS */
+html[lang="th"][data-thfont="bai"]{--display:'Bai Jamjuree',system-ui,sans-serif;--body:'Bai Jamjuree',system-ui,sans-serif;--mono:'Bai Jamjuree',system-ui,sans-serif}
 .look-switch{display:flex;align-items:center;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 4px 4px 12px;box-shadow:var(--shadow);font:500 .85rem var(--thai)}
 .look-switch span{color:var(--muted);margin-right:4px}
 .look-switch button{font:600 .85rem var(--thai);border:0;border-radius:999px;padding:6px 14px;cursor:pointer;background:transparent;color:var(--text)}
