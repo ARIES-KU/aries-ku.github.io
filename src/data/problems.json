@@ -8,10 +8,10 @@
       "question_th": "การตรวจสอบตามไม่ทันจำนวนสะพานที่อายุมากขึ้นทุกปี",
       "credit_th": "งานร่วมกับจุฬาลงกรณ์มหาวิทยาลัย",
       "context": "Visual inspection is slow, inconsistent between inspectors, and cannot reach every surface. Thailand's bridge stock is large and much of it is decades old.",
-      "approach": "UAV surveys that deliver high-resolution imagery of the structure, and nonlinear finite-element analysis that turns the observed damage into a structural assessment. AI damage detection is being developed in the NRCT projects.",
-      "findings": "On an RC bridge in service for more than seventy years, UAV imagery located the flexural-shear cracks precisely enough to compare them with the crack patterns from nonlinear finite-element analysis. The study hypothesized that the cracks came from fatigue under repeated loading, and showed the potential of UAV surveys to cut inspection time and cost.",
+      "approach": "UAV surveys that map the cracks on the whole structure, and nonlinear finite-element analysis run through the full loading history. Matching the cracks seen from the air against the simulated patterns calibrates the model to the structure's real fatigue age; a structure-specific S-N curve with Miner's rule then projects remaining life. AI damage detection is being developed in the NRCT projects.",
+      "findings": "On an RC bridge about eighty years in service, an uncertainty-based match of UAV crack maps (flexural crack spacing and shear crack inclination) to the simulated loading history showed that the bridge had consumed about 83% of its fatigue life. The uncalibrated model reached the same damage state at 54 years instead of 80, so it overestimated the damage rate. Traffic scenarios then gave the remaining service life and showed that keeping heavy trailers off the bridge would extend it.",
       "limits": "Image-based methods see surfaces. Internal defects, corrosion behind sound cover and prestressing losses still need non-destructive testing and sensors.",
-      "dois": ["https://doi.org/10.2749/tokyo.2025.1112"],
+      "dois": ["https://doi.org/10.1016/j.istruc.2026.113335", "https://doi.org/10.2749/tokyo.2025.1112"],
       "status": "active"
     },
     {

@@ -3,22 +3,22 @@
   "items": [
     {
       "image": "tile-structural.jpg",
-      "doi": "https://doi.org/10.2749/tokyo.2025.1112",
-      "_source": "abstract, IABSE Symposium Tokyo 2025 (OpenAlex, 26 Sep 2026); authorship and institutions from OpenAlex (28 Sep 2026): first author Chulalongkorn University",
+      "doi": "https://doi.org/10.1016/j.istruc.2026.113335",
+      "_source": "abstract of the revised manuscript R1 (STRUCTURES-D-26-04296, 9 Aug 2026), published as Structures 2026, article 113335; authorship and institutions from OpenAlex (10 Dec 2026): Kasetsart University and Chulalongkorn University. Earlier version of the same bridge study: IABSE Symposium Tokyo 2025, 10.2749/tokyo.2025.1112",
       "en": {
-        "kicker": "A bridge with seven decades of service",
-        "title": "Cracks that may tell a story of fatigue",
-        "problem": "An RC bridge that had carried traffic for more than seventy years showed flexural-shear cracks in its girders. Were they the marks of repeated loading, year after year?",
-        "did": "The team surveyed the bridge with a UAV, and the high-resolution images pinned down where each crack was. A nonlinear finite-element analysis following the AASHTO LRFD Bridge Design Specifications then assessed the girders' structural integrity, and the UAV images were used to identify and compare the crack patterns.",
-        "why": "Ageing concrete bridges cannot be climbed and hand-inspected often enough. A drone survey that feeds into structural analysis has clear potential to cut inspection time and cost and to make the assessment more precise.",
+        "kicker": "A bridge with eight decades of service",
+        "title": "Reading a bridge's fatigue age from its cracks",
+        "problem": "An RC bridge about eighty years old carries extensive cracking. A visual inspection gives it a condition rating, but a rating cannot say how many years of service the bridge has left.",
+        "did": "The team mapped the cracks with a UAV and ran nonlinear finite-element analysis through the bridge's whole loading history. Matching the crack spacing and shear crack angles seen from the air against the simulated patterns calibrated the model to the bridge's real fatigue age; a structure-specific S-N curve with Miner's rule then projected the remaining life under different traffic scenarios.",
+        "why": "Without the calibration the model would have reached the same damage at 54 years instead of 80, overestimating the damage rate. Turning field cracks into a remaining-life estimate lets an owner weigh options, such as keeping heavy trailers off the bridge, before deciding.",
         "credit": "Joint work with Chulalongkorn University"
       },
       "th": {
-        "kicker": "สะพานที่ใช้งานมากว่าเจ็ดสิบปี",
-        "title": "รอยร้าวที่อาจเล่าเรื่องความล้า",
-        "problem": "สะพานคอนกรีตเสริมเหล็กที่รับรถมากว่าเจ็ดสิบปีมีรอยร้าวแบบดัด-เฉือนในคาน คำถามคือรอยร้าวเหล่านี้เกิดจากน้ำหนักบรรทุกซ้ำๆ ปีแล้วปีเล่าหรือไม่",
-        "did": "ทีมวิจัยสำรวจสะพานด้วยอากาศยานไร้คนขับ ภาพความละเอียดสูงช่วยระบุตำแหน่งรอยร้าวแต่ละแห่ง แล้วใช้การวิเคราะห์ไฟไนต์เอลิเมนต์แบบไม่เชิงเส้นตามข้อกำหนด AASHTO LRFD ประเมินความมั่นคงของโครงสร้าง และใช้ภาพจากโดรนระบุและเทียบรูปแบบรอยร้าว",
-        "why": "สะพานคอนกรีตอายุมากมีจำนวนมาก ปีนขึ้นไปตรวจด้วยมือให้ทั่วและบ่อยพอได้ยาก การสำรวจด้วยโดรนที่ต่อเข้าการวิเคราะห์โครงสร้างมีศักยภาพช่วยลดเวลาและค่าใช้จ่ายในการตรวจ และทำให้ประเมินได้แม่นขึ้น",
+        "kicker": "สะพานที่ใช้งานมาราวแปดสิบปี",
+        "title": "อ่านอายุความล้าของสะพานจากรอยร้าว",
+        "problem": "สะพานคอนกรีตเสริมเหล็กอายุราวแปดสิบปีมีรอยร้าวจำนวนมาก การตรวจด้วยสายตาให้ได้แค่ระดับสภาพ แต่บอกไม่ได้ว่าสะพานยังใช้งานต่อได้อีกกี่ปี",
+        "did": "ทีมวิจัยสำรวจรอยร้าวด้วยอากาศยานไร้คนขับ และวิเคราะห์ไฟไนต์เอลิเมนต์แบบไม่เชิงเส้นตลอดประวัติการรับน้ำหนัก แล้วเทียบระยะห่างรอยร้าวดัดและมุมรอยร้าวเฉือนจากภาพถ่ายกับรูปแบบรอยร้าวจากแบบจำลอง เพื่อปรับแบบจำลองให้ตรงกับอายุความล้าจริงของสะพาน จากนั้นใช้เส้นโค้ง S-N เฉพาะของโครงสร้างนี้ร่วมกับกฎของไมเนอร์ประเมินอายุที่เหลือภายใต้สถานการณ์จราจรแบบต่าง ๆ",
+        "why": "ถ้าไม่ปรับแบบจำลอง จะได้ความเสียหายระดับเดียวกันที่ 54 ปีแทนที่จะเป็น 80 ปี คือประเมินอัตราความเสียหายสูงเกินจริง การแปลงรอยร้าวในสนามเป็นอายุที่เหลือช่วยให้เจ้าของสะพานเทียบทางเลือก เช่น ห้ามรถพ่วงหนักผ่าน ก่อนตัดสินใจ",
         "credit": "งานร่วมกับจุฬาลงกรณ์มหาวิทยาลัย"
       }
     },
