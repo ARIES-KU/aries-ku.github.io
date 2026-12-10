@@ -95,8 +95,8 @@ const showLook = import.meta.env.DEV || import.meta.env.PUBLIC_THEME_SWITCH === 
             {showLook && <img class="logo-on-dark" src="/images/logo-h-white.png" alt="ARIES" width="133" height="44" />}
             <img class="ku" src="/images/ku_logo.png" alt="Kasetsart University" width="44" height="44" />
           </div>
-          <p class="name"><b>ARIES</b><br />Center of Excellence for Advanced Resilience and Intelligent Engineering of Structural Systems<br /><span lang="th">ศูนย์เชี่ยวชาญเฉพาะทางวิศวกรรมระบบโครงสร้างอัจฉริยะเพื่อความยั่งยืน</span><br />Department of Civil Engineering, Faculty of Engineering, Kasetsart University</p>
-          <small>© {new Date().getFullYear()} ARIES Center, Kasetsart University. Operating under the Department of Civil Engineering; formal establishment as a center of excellence is in progress.</small>
+          <p class="name"><b>ARIES</b><br />Center of Excellence for Advanced Resilience and Intelligent Engineering of Structural Systems<br /><span lang="th">ศูนย์ความเป็นเลิศด้านวิศวกรรมระบบโครงสร้างอัจฉริยะเพื่อความยั่งยืน</span><br />Department of Civil Engineering, Faculty of Engineering, Kasetsart University</p>
+          <small>© {new Date().getFullYear()} ARIES Center, Kasetsart University. A research group of the Department of Civil Engineering; establishment as a center of excellence within the Faculty of Engineering awaits approval by the University Council.</small>
         </div>
         <div class="links">
           {nav.slice(1).map((n) => <a href={lang === 'th' ? n.thHref : n.enHref} hreflang={enOnly(n) ? 'en' : undefined}>{lang === 'th' ? n.th : n.en}{enOnly(n) && <span class="en-tag" lang="en" title="หน้านี้เป็นภาษาอังกฤษ">EN</span>}</a>)}

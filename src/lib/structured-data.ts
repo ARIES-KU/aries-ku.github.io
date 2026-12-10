@@ -15,14 +15,14 @@ export function centerJsonLd(site: URL) {
     alternateName: [
       'ARIES',
       'Center of Excellence for Advanced Resilience and Intelligent Engineering of Structural Systems',
-      'ศูนย์เชี่ยวชาญเฉพาะทางวิศวกรรมระบบโครงสร้างอัจฉริยะเพื่อความยั่งยืน',
+      'ศูนย์ความเป็นเลิศด้านวิศวกรรมระบบโครงสร้างอัจฉริยะเพื่อความยั่งยืน',
       'ศวอ.',
     ],
     description:
-      'Research center operating under the Department of Civil Engineering, Kasetsart University, that develops AI, digital-twin and field-sensing technologies for assessing and maintaining bridges, buildings and other infrastructure.',
+      'Research center that started in 2026 as a research group of the Department of Civil Engineering, Kasetsart University, and develops AI, digital-twin and field-sensing technologies for assessing and maintaining bridges, buildings and other infrastructure.',
     url: u('/'),
     logo: u('/images/logo.png'),
-    // foundingDate: add the date the Dean signs the establishment memo (not signed as of 28 Sep 2026)
+    // foundingDate: add the date the University Council approves the center (endorsed by the faculty committee 2 Dec 2026, not yet approved by the Council)
     email: 'supasit.sriv@ku.ac.th',
     address: {
       '@type': 'PostalAddress',
