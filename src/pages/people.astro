@@ -82,7 +82,7 @@ const filled = roster.filter((g) => g.members.length > 0);
         <div class="doors">
           {m.doors.map((d) => <article class="door"><h3>{d.who}</h3><p>{d.offer}</p></article>)}
         </div>
-        <p style="margin-top:20px"><a class="btn primary" href="/contact/">{P.contactBtn}</a> <a class="btn ghost" href="/mission/" style="margin-left:8px">{P.missionBtn}</a></p>
+        <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 12px"><a class="btn primary" href="/contact/">{P.contactBtn}</a><a class="btn ghost" href="/mission/">{P.missionBtn}</a></p>
       </section>
 
       <p class="updated">{P.updatedL} {updatedText}</p>

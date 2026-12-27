@@ -189,7 +189,7 @@ html[data-look="navy"] footer .en-tag{color:#9FB3D1;border-color:rgba(255,255,25
 .avatar{width:72px;height:72px;border-radius:50%;background:var(--cyan-soft);color:var(--navy);display:grid;place-items:center;font-weight:600;font-size:1.3rem;letter-spacing:.03em}
 .person .role{color:var(--cyan-ink);font-weight:600;font-size:.92rem}
 .person .aff{color:var(--muted);font-size:.92rem}
-.person .links{display:flex;gap:12px;font-size:.88rem;margin-top:auto}
+.person .links{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.88rem;margin-top:auto}
 @media (max-width:860px){.cards3{grid-template-columns:1fr}}
 .group{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .group header{padding:14px 20px;background:var(--surface-2);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
