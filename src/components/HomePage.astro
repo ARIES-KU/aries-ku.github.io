@@ -6,6 +6,7 @@ import research from '../data/research.json';
 import stories from '../data/stories.json';
 import pages from '../data/pages.json';
 import { faculty, roster, groups, rosterIsEmpty } from '../lib/people';
+import Avatar from './Avatar.astro';
 
 interface Props { lang: 'en' | 'th' }
 const { lang } = Astro.props;
@@ -18,9 +19,10 @@ const tiles = research.pillars.map((p) => ({ name: th ? p.name_th : p.name, tile
 for (const x of research.extraTiles) tiles.splice(x.position, 0, { name: th ? x.name_th : x.name, tile: x.tile, status: x.status });
 
 const team = [
-  ...faculty.map((f) => ({ ini: f.initials, name: th ? f.name_th : f.name, role: th ? f.role_th : f.role, pending: false })),
+  ...faculty.map((f) => ({ ini: f.initials, photo: f.photo, name: th ? f.name_th : f.name, role: th ? f.role_th : f.role, pending: false })),
   ...roster.flatMap((g) => g.members.map((m) => ({
     ini: m.initials,
+    photo: m.photo,
     name: th ? m.name_th : m.name,
     role: `${th ? g.role_th : g.role} · ${groups[m.group].long}`,
     pending: !!m.pending,
@@ -149,7 +151,7 @@ const latestNews = [...news.items].sort((a, b) => b.date.localeCompare(a.date)).
       <div class="sec-head"><h2>{T.teamH}</h2><p class="muted">{T.teamP}</p></div>
       <div class="team">
         {team.map((m) => (
-          <div class={m.pending ? 'member pending' : 'member'}><div class="av">{m.ini}</div><div><div class="nm">{m.name}</div><div class="rl">{m.role}</div>{m.pending && <span class="pend">{P.pendingTag}</span>}</div></div>
+          <div class={m.pending ? 'member pending' : 'member'}><Avatar class="av" photo={m.photo} initials={m.ini} name={m.name} size={56} /><div><div class="nm">{m.name}</div><div class="rl">{m.role}</div>{m.pending && <span class="pend">{P.pendingTag}</span>}</div></div>
         ))}
       </div>
       {rosterIsEmpty && <p class="muted" style="margin-top:14px">{P.rosterEmpty}</p>}

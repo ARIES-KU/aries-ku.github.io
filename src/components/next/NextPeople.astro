@@ -2,6 +2,7 @@
 // ARIES Next, People: faculty, the roster (only people who have consented are in the repository; on this machine
 // the local pending file adds the others, marked "not public yet", exactly as in v1), alumni, and the doors in.
 import Next from '../../layouts/Next.astro';
+import Avatar from '../Avatar.astro';
 import { faculty, roster, groups, alumni, supportedBy, updated, rosterIsEmpty } from '../../lib/people';
 import m from '../../data/mission.json';
 import pages from '../../data/pages.json';
@@ -24,7 +25,7 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
         <div class="nx-grid nx-g3">
           {faculty.map((f) => (
             <article class="nx-panel nx-person">
-              <span class="av" aria-hidden="true">{f.initials}</span>
+              <Avatar class="av" tag="span" hideInitials photo={f.photo} initials={f.initials} name={f.name} size={44} />
               <h3>{f.name}</h3>
               <p class="nx-k nx-role">{f.role}</p>
               <p class="nx-soft">{f.about}</p>
@@ -45,7 +46,10 @@ const pad = (i: number) => String(i + 1).padStart(2, '0');
               <ul class="nx-roster">
                 {g.members.map((mb) => (
                   <li class={mb.pending ? 'pending' : undefined}>
-                    <span><b>{mb.name}</b> <span class="nx-thname" lang="th">{mb.name_th}</span>{mb.pending && <em class="nx-pend">{P.pendingTag}</em>}<small>{mb.topic}</small></span>
+                    <span class="nx-who">
+                      <Avatar class="av" tag="span" hideInitials photo={mb.photo} initials={mb.initials} name={mb.name} size={44} />
+                      <span><b>{mb.name}</b> <span class="nx-thname" lang="th">{mb.name_th}</span>{mb.pending && <em class="nx-pend">{P.pendingTag}</em>}</span>
+                    </span>
                     <span class="nx-chip">{groups[mb.group].short}</span>
                   </li>
                 ))}

@@ -11,6 +11,7 @@ import stories from '../../data/stories.json';
 import news from '../../data/news.json';
 import pages from '../../data/pages.json';
 import { faculty, roster, groups, rosterIsEmpty } from '../../lib/people';
+import Avatar from '../Avatar.astro';
 // static frames of the scene (rendered from it in capture mode), shown when the 3D scene does not run
 const frames = Object.values(import.meta.glob<{ default: ImageMetadata }>('../../assets/next/chain-*.jpg', { eager: true }))
   .map((m) => m.default)
@@ -34,9 +35,9 @@ const thesis = th ? T.directionP : mission.thesis;
 // newest first whatever order the file is in; the newest is marked
 const latestNews = [...news.items].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4);
 const team = [
-  ...faculty.map((f) => ({ ini: f.initials, name: th ? f.name_th : f.name, role: th ? f.role_th : f.role, pending: false })),
+  ...faculty.map((f) => ({ ini: f.initials, photo: f.photo, name: th ? f.name_th : f.name, role: th ? f.role_th : f.role, pending: false })),
   ...roster.flatMap((g) => g.members.map((m) => ({
-    ini: m.initials, name: th ? m.name_th : m.name, role: `${th ? g.role_th : g.role} · ${groups[m.group].long}`, pending: !!m.pending,
+    ini: m.initials, photo: m.photo, name: th ? m.name_th : m.name, role: `${th ? g.role_th : g.role} · ${groups[m.group].long}`, pending: !!m.pending,
   }))),
 ];
 const nx = (p: string) => `/next${p}`;
@@ -199,7 +200,7 @@ const nx = (p: string) => `/next${p}`;
       <ul class="nx-team">
         {team.map((m) => (
           <li class={m.pending ? 'pending' : undefined}>
-            <span class="av" lang="en" aria-hidden="true">{m.ini}</span>
+            <Avatar class="av" tag="span" initialsLang="en" hideInitials photo={m.photo} initials={m.ini} name={m.name} size={44} />
             <span><b>{m.name}</b><small>{m.role}</small>{m.pending && <em class="nx-pend">{PH.pendingTag}</em>}</span>
           </li>
         ))}

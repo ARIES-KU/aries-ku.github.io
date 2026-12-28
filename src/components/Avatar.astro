@@ -1,0 +1,8 @@
+---
+// The circle beside a person's name: their photo when they have one, otherwise their initials.
+interface Props { photo?: string; initials: string; name: string; size: number; class: string; tag?: 'div' | 'span'; hideInitials?: boolean; initialsLang?: string }
+const { photo, initials, name, size, class: cls, tag: Tag = 'div', hideInitials, initialsLang } = Astro.props;
+---
+{photo
+  ? <img class={cls} src={`/images/people/${photo}`} alt={name} width={size} height={size} loading="lazy" />
+  : <Tag class={cls} lang={initialsLang} aria-hidden={hideInitials ? 'true' : undefined}>{initials}</Tag>}

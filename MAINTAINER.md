@@ -14,6 +14,7 @@
 |---|---|---|
 | ข่าวใหม่ | `src/data/news.json` (ใส่บนสุด หน้าแรกแสดง 4 ชิ้นแรก) | มีเรื่องใหม่ |
 | คนเข้า / จบ / เปลี่ยนชั้นปี | `src/data/people.json` (คนจบย้ายจาก `roster` ไป `alumni` และแก้ `updated`) | ต้นภาคการศึกษา |
+| รูปคน | ใส่ไฟล์ใน `public/images/people/` แล้วใส่ชื่อไฟล์ในช่อง `photo` ของคนนั้นใน `src/data/people.json` เตรียมรูปด้วย `python "C:/Users/supas/Research Empire/tools/aries_site/people_photo.py" <รูป> <ชื่อสั้น>` (ตัดเป็นสี่เหลี่ยมจัตุรัส ย่อขนาด และลบข้อมูลที่ติดมากับไฟล์) | **เฉพาะคนที่ยินยอมให้ใช้รูปของตัวเองแล้ว** ถ้าเอาคนออกจากรายชื่อ ให้ลบไฟล์รูปด้วย |
 | โครงการใหม่ / เปลี่ยนสถานะ | `src/data/projects.json` | มีการเปลี่ยนแปลง |
 | ผลงานตีพิมพ์ | รัน `npm run pubs` (ห้ามพิมพ์เองใน `publications.json`) | เดือนละครั้ง |
 | โลโก้พันธมิตร | เปลี่ยน `logoApproved` เป็น `true` ใน `src/data/partners.json` **เฉพาะเมื่อหน่วยงานอนุญาตแล้ว** | ได้รับอนุญาต |
@@ -31,7 +32,7 @@ npm run build        # สร้างเว็บจริงลงโฟลเ
 ## เผยแพร่
 
 ```
-git add src/data/
+git add src/data/ public/images/people/
 git commit -m "อธิบายสั้นๆ ว่าแก้อะไร"
 git push
 ```

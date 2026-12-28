@@ -159,6 +159,7 @@ html[data-look="navy"] footer .en-tag{color:#9FB3D1;border-color:rgba(255,255,25
 .av{width:56px;height:56px;border-radius:50%;background:var(--cyan-soft);color:var(--navy);display:grid;place-items:center;font-weight:600;font-size:1.02rem;letter-spacing:.02em}
 .member .nm{font-weight:600;line-height:1.35;color:var(--navy)}
 .member .rl{color:var(--muted);font-size:.9rem;line-height:1.4}
+img.av,img.avatar{display:block;object-fit:cover}
 @media (max-width:860px){.team{grid-template-columns:1fr}}
 
 .status{margin-top:56px;border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.95rem}
@@ -258,7 +259,8 @@ footer small{display:block;margin-top:18px;font-size:.82rem;color:var(--muted)}
 .team-photo b{color:var(--text);font-size:1.05rem}
 .roster{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px 10px}
 .roster .sub{font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan-ink);padding:16px 0 8px;border-bottom:2px solid var(--line)}
-.roster .members li{padding:12px 0}
+.roster .members li{padding:12px 0;grid-template-columns:56px minmax(0,1fr) auto;column-gap:14px;row-gap:4px}
+@media (max-width:560px){.roster .members li{grid-template-columns:56px minmax(0,1fr)}.roster .members .av{grid-row:span 2}.roster .members .grp-tag{grid-column:2}}
 .roster .members li:first-child{border-top:0}
 .grp-tag{font-size:.76rem;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:2px 10px;white-space:nowrap}
 .alumni{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}

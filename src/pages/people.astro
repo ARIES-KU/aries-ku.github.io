@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Avatar from '../components/Avatar.astro';
 import { faculty, roster, groups, alumni, supportedBy, updated, rosterIsEmpty } from '../lib/people';
 import m from '../data/mission.json';
 import pages from '../data/pages.json';
@@ -23,7 +24,7 @@ const filled = roster.filter((g) => g.members.length > 0);
         <div class="cards3">
           {faculty.map((f) => (
             <article class="person">
-              <div class="avatar">{f.initials}</div>
+              <Avatar class="avatar" photo={f.photo} initials={f.initials} name={f.name} size={72} />
               <div><h3>{f.name}</h3><p class="role">{f.role}</p></div>
               <p class="aff">{f.about}</p>
               <div class="links">{f.links.map((l) => <a href={l.href} rel={l.href.startsWith('http') ? 'noopener' : undefined}>{l.label}</a>)}</div>
@@ -46,10 +47,8 @@ const filled = roster.filter((g) => g.members.length > 0);
                 <ul class="members">
                   {g.members.map((mb) => (
                     <li class={mb.pending ? 'pending' : undefined}>
-                      <div>
-                        <div class="n">{mb.name} <span class="th-name" lang="th">{mb.name_th}</span>{mb.pending && <span class="pend">{P.pendingTag}</span>}</div>
-                        <div class="t">{mb.topic}</div>
-                      </div>
+                      <Avatar class="av" photo={mb.photo} initials={mb.initials} name={mb.name} size={56} />
+                      <div class="n">{mb.name} <span class="th-name" lang="th">{mb.name_th}</span>{mb.pending && <span class="pend">{P.pendingTag}</span>}</div>
                       <span class="grp-tag">{groups[mb.group].short}</span>
                     </li>
                   ))}

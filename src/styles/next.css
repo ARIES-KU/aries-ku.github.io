@@ -321,14 +321,18 @@ html:not(.nx-live) .nx-card { width: 100%; }
 .nx-sec .nx-prose2 + .nx-pipe, .nx-doors + .nx-prose2 { margin-top: 28px; }
 
 /* people */
-.nx-person .av, .nx-team .av { display: inline-grid; place-items: center; flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(92, 200, 255, .45); font: 500 .78rem var(--nx-mono); color: var(--nx-cyan-2); letter-spacing: .06em; }
+.nx-person .av, .nx-team .av, .nx-roster .av { display: inline-grid; place-items: center; flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(92, 200, 255, .45); font: 500 .78rem var(--nx-mono); color: var(--nx-cyan-2); letter-spacing: .06em; }
 .nx-person h3 { margin-top: 16px; }
+.nx-person img.av, .nx-team img.av, .nx-roster img.av { display: block; object-fit: cover; }
 .nx-role { color: var(--nx-muted); margin: 0 0 12px; text-transform: none; letter-spacing: .04em; line-height: 1.5; }
 .nx-links { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 10px; font-size: .9rem; }
 .nx-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .nx-roster { list-style: none; margin: 0; padding: 0; }
 .nx-roster li { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--nx-line); }
 .nx-roster li > span:first-child { min-width: 0; }
+.nx-who { display: flex; align-items: center; gap: 14px; }
+.nx-who > span:last-child { min-width: 0; }
+.nx-who + .nx-chip { align-self: center; }
 .nx-roster small { display: block; color: var(--nx-soft); margin-top: 2px; font-size: .92rem; }
 .nx-thname { color: var(--nx-muted); font-size: .9rem; margin-left: 4px; }
 .nx-pend { display: inline-block; margin-left: 8px; font: 500 .58rem var(--nx-mono); letter-spacing: .1em; text-transform: uppercase; font-style: normal; color: var(--nx-amber); border: 1px solid rgba(255, 176, 32, .45); border-radius: 3px; padding: 2px 5px; vertical-align: 2px; }
@@ -457,6 +461,7 @@ details[open] > .nx-problem-row .no::after { content: "\2212"; color: var(--nx-c
   .nx-case-body { padding: 18px 18px 20px; }
   .nx-roster li { flex-direction: column; gap: 8px; }
   .nx-roster .nx-chip { white-space: normal; }
+  .nx-who + .nx-chip { align-self: flex-start; margin-left: 58px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

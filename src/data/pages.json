@@ -47,13 +47,13 @@
     "flagLink": "Why this program, and where it leads →"
   },
   "people": {
-    "description": "Faculty, researchers and students of the ARIES Center, what each works on, and how to join or collaborate.",
+    "description": "Faculty, researchers and students of the ARIES Center, and how to join or collaborate.",
     "eyebrow": "People",
     "title": "Members",
     "lead": "Two founding faculty, a senior advisor, and the researchers and students who do the work. If you want to work with us, the doors are at the bottom of this page.",
     "facultyH": "Faculty",
     "rosterH": "Researchers and Students",
-    "rosterP": "Each entry names the question the person is working on. English names as each member spells them in their own documents.",
+    "rosterP": "English names as each member spells them in their own documents. The label shows each person's research group.",
     "rosterEmpty": "Researcher and student profiles appear here once each person has confirmed.",
     "pendingTag": "not public yet",
     "alumniH": "Alumni",

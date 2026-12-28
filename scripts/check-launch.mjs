@@ -1,7 +1,7 @@
 // npm run check-launch            launch check (blocks on anything that must be settled first)
 // PREVIEW=true npm run check-launch  preview check: faculty text still under review is allowed, noindex is added
 // The deploy workflow runs this before every build.
-import { readFile, access } from 'node:fs/promises';
+import { readFile, readdir, access } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
 const read = async (p) => JSON.parse(await readFile(new URL(p, root), 'utf8'));
@@ -20,6 +20,13 @@ const facultyIssue = (msg) => (preview ? warnings : blockers).push(msg);
 // people.json is public: everyone in it must have consented. Pending people belong in the local-only file.
 for (const f of people.faculty) if (!f.consent) facultyIssue(`faculty has not reviewed/approved their entry: ${f.name}`);
 for (const g of people.roster) for (const m of g.members) if (!m.consent) blockers.push(`in people.json without consent: ${m.name} (${g.label}); move them to people.pending.json`);
+// Photos: everything in public/ goes online, so each file must be the `photo` of someone here who has consented,
+// and each `photo` must name a file that is there (same spelling, capitals included: the server tells them apart).
+const PHOTOS = 'public/images/people/';
+const files = (await readdir(new URL(PHOTOS, root)).catch(() => [])).filter((f) => f !== '.gitkeep' && f !== '.DS_Store');
+const everyone = [...people.faculty, ...people.roster.flatMap((g) => g.members)];
+for (const f of files) if (!everyone.some((p) => p.photo === f && p.consent === true)) blockers.push(`${PHOTOS}${f} is not the photo of anyone in people.json who has consented: remove the file`);
+for (const p of everyone) if (p.photo && !files.includes(p.photo)) blockers.push(`photo of ${p.name} names a file that is not there: ${PHOTOS}${p.photo}`);
 if (process.env.CI && (await exists('src/data/people.pending.json'))) blockers.push('src/data/people.pending.json reached GitHub: it must stay local (it is in .gitignore)');
 
 if (!partners.show) warnings.push('partner section hidden until partners agree in writing (decision 28 Sep 2026)');
